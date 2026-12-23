@@ -1,0 +1,15 @@
+# Machine-specific state and private session data
+.codex/
+.vscode/
+CodexProjects/
+auth.json
+history.jsonl
+project.json
+*.sqlite*
+*.vscdb*
+.env
+.env.*
+*.log
+*.zip
+Thumbs.db
+.DS_Store

@@ -1,0 +1,4 @@
+*.bat -text
+*.reg binary
+*.txt -text
+*.md text eol=lf
